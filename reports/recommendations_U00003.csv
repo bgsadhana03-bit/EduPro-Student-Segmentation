@@ -1,0 +1,6 @@
+CourseID,CourseName,CourseCategory,CourseLevel,CoursePrice,CourseRating
+CR00020,Email Marketing,Marketing,Intermediate,0.0,4.11
+CR00035,Cyber Threat Intelligence,Cybersecurity,Beginner,0.0,4.94
+CR00038,Risk Management,Project Management,Intermediate,342.61,4.84
+CR00001,Python Basics,Programming,Beginner,472.28,4.74
+CR00055,Full-Stack Web Development,Web Development,Advanced,57.32,4.74
